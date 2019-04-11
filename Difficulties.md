@@ -6,5 +6,6 @@
      - Travis.yml configuration
 
 
+
 - Outstanding: 
      - get Code Climate working for SimpleCov
