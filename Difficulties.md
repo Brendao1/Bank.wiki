@@ -4,7 +4,7 @@
 - Getting Code Climate to track test coverage with SimpleCov
 - Bundler version for running Rubocop
 - Travis.yml configuration
-- GitHub reporting the repo as being CSS. Used git rm --cached to ignore the coverage folder, this fixed the issue:
+- GitHub reporting the repo as being CSS. Used git rm --cached to ignore the coverage folder, this fixed the issue because the coverage files include a lot of HTML and css:
 ```
 git rm -r --cached .
 git add .
