@@ -1,4 +1,4 @@
-Outstanding:
+## Outstanding
 
 Code quality: 
 - get Code Climate working for SimpleCov
