@@ -13,3 +13,4 @@ git commit -m "Clean up ignored files"
 
 - Outstanding: 
      - get Code Climate working for SimpleCov
+     - mock and stub class dependencies in the tests
