@@ -1,8 +1,9 @@
 ## Outstanding
 
 Code quality: 
-- get Code Climate working for SimpleCov
+- install Coveralls
+- [get Code Climate working for SimpleCov] << tried this and failed
 
 Testing:
-- mock and stub class dependencies in the spec
+- check mock and stub class dependencies in the spec
 - test behaviour vs state
